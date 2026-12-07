@@ -29,5 +29,5 @@ npm run start 30 325
 OR
 
 ```
-node src/index.js 325
+node src/index.js 30 325
 ```
